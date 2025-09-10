@@ -1,0 +1,59 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: 'Orbitron', 'Courier New', monospace;
+    margin: 0;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.days {
+    margin-bottom: 30px;
+    font-size: 1.2em;
+    color: #888;
+    letter-spacing: 2px;
+}
+.days .active {
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 0 8px #fff;
+}
+.clock-box {
+    background: #222;
+    border-radius: 30px;
+    border: 6px solid #222;
+    padding: 30px 60px;
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+.clock {
+    font-size: 7em;
+    font-family: 'Orbitron', 'Courier New', monospace;
+    letter-spacing: 10px;
+    text-shadow: 0 0 20px #fff;
+}
+.ampm {
+    font-size: 2em;
+    margin-left: 20px;
+    align-self: flex-end;
+    font-family: 'Orbitron', 'Courier New', monospace;
+}
+.date {
+    font-size: 2em;
+    margin-top: 10px;
+    letter-spacing: 3px;
+    color: #fff;
+    text-shadow: 0 0 8px #fff;
+}
+.timezone {
+    font-size: 1em;
+    margin-top: 20px;
+    color: #888;
+    letter-spacing: 1px;
+}
